@@ -1,0 +1,7 @@
+project: savantenvs/rapidcheck
+target: fuzz_gen
+
+cmds:
+  - cmd: /mayhem/fuzz_gen
+    libfuzzer: true
+    timeout: 5
